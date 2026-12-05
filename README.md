@@ -564,3 +564,7 @@ When reporting issues, include:
 - Related config or menu files.
 - Console error logs.
 - Steps to reproduce the issue.
+
+## Automated clean builds
+
+See [BUILD-AND-SCAN.md](BUILD-AND-SCAN.md) for GitHub Actions, the same local build/check command, aj-compatible JavaScript detection, deep LMX checks and verified release artifacts.

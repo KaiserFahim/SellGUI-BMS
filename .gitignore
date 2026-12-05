@@ -7,3 +7,9 @@ Thumbs.db
 
 # Local compile-only plugin APIs
 libs/*.jar
+
+# Local/CI output
+*.log
+__pycache__/
+scan-reports/
+dist/

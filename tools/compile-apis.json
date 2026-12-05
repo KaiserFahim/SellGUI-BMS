@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/brcdev-minecraft/shopgui-api/releases/download/3.1.0/shopgui-api-3.1.0.jar",
+    "filename": "shopgui-api-3.1.0.jar",
+    "sha256": "201f1fc9d19b852e134477cd3676c1386d29e736545ca9448b12a857cd9ef153",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/retrooper/packetevents/releases/download/v2.11.2/packetevents-spigot-2.11.2.jar",
+    "filename": "packetevents-spigot-2.11.2.jar",
+    "sha256": "e62dd46a3236786d81d8066807ff78ea522ef14c7568dca8985dcfe1976ea7dd",
+    "status": 200
+  }
+]
