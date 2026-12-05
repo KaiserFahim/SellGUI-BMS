@@ -18,6 +18,9 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
 class PixelProfilerHookTest {
+    public static class ProcessedPlugin extends JavaPlugin {
+        public double unitPrice(ItemStack stack) { return 0; }
+    }
     static class Profiler extends JavaPlugin {
         private ShopManager shopManager;
         private SalesManager salesManager;
@@ -54,6 +57,23 @@ class PixelProfilerHookTest {
         assertEquals(7, hook.price(item));
         PriceBook.value = 3.5;
         assertEquals(3.5, hook.price(item));
+    }
+    @Test void processedGoodsUseTheirExactPriceEvenWithoutTheProfiler() {
+        ProcessedPlugin processed = mock(ProcessedPlugin.class);
+        when(processed.isEnabled()).thenReturn(true);
+        when(Bukkit.getPluginManager().getPlugin("BMSProcessedGoods")).thenReturn(processed);
+        when(processed.unitPrice(item)).thenReturn(12.5);
+        when(profiler.isEnabled()).thenReturn(false);
+        assertEquals(12.5, hook.price(item));
+    }
+    @Test void invalidProcessedPricesFallBackToTheProfilerQuote() {
+        ProcessedPlugin processed = mock(ProcessedPlugin.class);
+        when(processed.isEnabled()).thenReturn(true);
+        when(Bukkit.getPluginManager().getPlugin("BMSProcessedGoods")).thenReturn(processed);
+        for (double value : new double[]{0, -1, Double.NaN, Double.POSITIVE_INFINITY}) {
+            when(processed.unitPrice(item)).thenReturn(value);
+            assertEquals(7, hook.price(item));
+        }
     }
     @Test void profilerRestrictionsWinOverAnyPrice() {
         ShopManager.permitted = false;

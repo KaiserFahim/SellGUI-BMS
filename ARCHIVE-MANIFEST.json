@@ -3,9 +3,309 @@
   "repo": "SellGUI-BMS",
   "version": "local-source",
   "live": false,
-  "artifact": null,
-  "sha256": null,
+  "artifact": "artifacts/SellGUI-3.1.8-pixelprofiler.1.jar",
+  "sha256": "19d619adf5fb14174e8207f4edc03295585761c8d8fba0abdce1f46d7efd9edf",
   "source_root": "G:/Github Repos/PixelProfiler/SellGUI-3.1",
-  "source_files": [],
-  "source_build_match": "not rebuilt"
+  "source_files": [
+    {
+      "path": "src/main/java/me/aov/sellgui/addons/AddonManager.java",
+      "sha256": "e2df1411c73838c8df6b3bcd8206be45ee1af5cd55cd486018cf51baa49626c7"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/api/PlayerSellItemsEvent.java",
+      "sha256": "8f454c4c5e3200bd4d6def62a3d16231411e73d4c04c42c1843d6b28fd5f8631"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/api/SellGUIEvents.java",
+      "sha256": "d394a88e7a422c4b8af33a467b1c5755956c9c9e9ae7fdd2b0fc34e979e5ba9e"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/api/SellGUIItemsSoldEvent.java",
+      "sha256": "a00f8ee5a84c3d3f0422f112e6355bf333ca9c14d820277d99f2aa0571e0d288"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/api/SellGUIPriceProvider.java",
+      "sha256": "d74e8114617ddf5e16294d2c84201b24b40037de2ffacb8674a2e3b62a93996f"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/api/SoldItem.java",
+      "sha256": "4c8dd75652aa7038a556f56c04d7748bd4c1047f47f2a3a070f6889b35a14cf8"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/cache/PriceCache.java",
+      "sha256": "760a27615ee3abf85711bb94854a37ff0d7b138a7ffe1f46da4c2c081066a3ac"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/AutosellCommand.java",
+      "sha256": "191e5eef56a0dfe3eaa6d8848a43e60e15a177b9e350d1f239b8d81adac598e6"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/CustomItemsCommand.java",
+      "sha256": "1f8e0dcdbdf41373cab01e6e4fa6d8b07d6a6f674b1729e623ac2c3ca00a175b"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/PriceSetterCommand.java",
+      "sha256": "9c40263a4a6b10afeda9b73214835e60aa260f958975bfbc1f4f0e9127a0254a"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/PriceSetterTabCompleter.java",
+      "sha256": "dcc02bc407797bbd1ed237d99a6717787d8ea1ec254899881e77996b19d613eb"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/SellAllCommand.java",
+      "sha256": "3984203e4ef4ed529847e6b51e3a9c4f5f52e94de4e238cafc6d7867dca6301b"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/SellCommand.java",
+      "sha256": "9a2b325583b843e3852486d5417ea81ad8602ce1303525b4ca6b5dc6c93d2517"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/commands/SellGUITabCompleter.java",
+      "sha256": "8af523a39eb150c61cc1682733d73e3513f32eadc5885b2cb87f3e59e2ebd4cf"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/config/ConfigManager.java",
+      "sha256": "ba84ad1cc8ed5e956c78c27fce38c36ffc48b6ac8ebf07d60546e733b68ae40a"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/EssentialsHolder.java",
+      "sha256": "3f44ea29f00464cba8e3db8030ce59afa1e0903fd0e29a26a1a2d7fa16b29aa9"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/gui/AutosellSettingsGUI.java",
+      "sha256": "ffedb68b66a383ba0338fa85d76bb9c407eb5fd067884fc6746271ff67adfcaf"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/gui/GUIManager.java",
+      "sha256": "2db08d37f7d5ce8d0f2a383cdd6aa0a648f07127895912296b040f1bdd3a1290"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/gui/PriceEvaluationGUI.java",
+      "sha256": "436f3a95226ff6edaf9e04de4d83139f4e18270bef72f857b62b83608911e1f4"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/gui/PriceSetterGUI.java",
+      "sha256": "daf355b8a545d5363c7f048b16a6fdb292b64cb4768885caae7e9ca03834e6e1"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/gui/SellMenuConfig.java",
+      "sha256": "79f796ddf3a91f0f6bd2f0a0c95a3b3fd5c32d78df38ff6e20239dac65dd94e7"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/handlers/InventoryHandler.java",
+      "sha256": "aba697ae57c7cba2657b796c34c7a0b8ac0240d29380f266cacbfda01477beab"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/handlers/PlaceholderHandler.java",
+      "sha256": "3b631ccfbdae5bccfc069b5ee4f8f3299b305fc733ce5e01167d900597f8f21d"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/handlers/SellGUIPlaceholderExpansion.java",
+      "sha256": "5c5c72b712f936e7872de92833a6661cee203274b9dea44f3d5b10ce0d93db08"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/handlers/SoundHandler.java",
+      "sha256": "ac3ce9dc365482f6fcd08e79b1254b91670ea2c44a0e85d927b88ecab09b1d8d"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/hooks/PacketEventsHook.java",
+      "sha256": "21e62267a87e72556c2261c27890d1d98296011369f99357b963c9acc6b18db6"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/hooks/PixelProfilerHook.java",
+      "sha256": "144a0d22a58d7e8e6a802b971429801ac4034359bd381f8ccd08dcc255795392"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/hooks/PixelSale.java",
+      "sha256": "09a53835ced275efa00c6d00feea77f95bfb8fc812d8964f74e597f3dfd245d3"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/hooks/ProcessedGoodsBridge.java",
+      "sha256": "77863ebbf4a8527f578a6e32705033e7efd1fbe81f423f261a53424fac738c84"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/ItemParser.java",
+      "sha256": "7dfd80751b09851fac672d3ca6edf569925a0292287df526867bb97bd13ba553"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/AutosellPlayerListener.java",
+      "sha256": "2f6dc937a4b7bdc2600162c3442946b722f9dc9a2c25df02b0d673953252e89c"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/AutosellSearchListener.java",
+      "sha256": "4c51d58efe5a8b3970da9ec15a818e281e44f694bddaeec1d7f36380099622b1"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/InventoryListeners.java",
+      "sha256": "51b410480c34b9f30d1f5244394026e77e2d562f5b7d61993a979dfb919d9a86"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/ItemStackNormalizeListener.java",
+      "sha256": "d03f4f0be19e14750bad5737470b5927afa66331dc2b433fefe717176544ec04"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PacketEventsPacketListener.java",
+      "sha256": "4f893d11460ae072c60cfe945a2cc9514db9a153be3dd6957d1e0689adb5ee19"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PlayerLeaveListener.java",
+      "sha256": "5185ab0f52c32b78620c087a1233459d59962d63b4d71e0d246a680469c15339"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PlayerListener.java",
+      "sha256": "6d3b75378a7f40a1a46e70dc61fb909afc3f2961f09513ff03a54a280b0c88ad"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PriceEvaluationListener.java",
+      "sha256": "2e05a09b22cb8f9e7c56d7ad6aaeaf4df281847736a776ffe244ad189affd01d"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PriceSetterChatListener.java",
+      "sha256": "9e23641b4e73e6597760c5aef4c7f486e616c201a4ab4570da3393a3ea52ece3"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/PriceSetterListener.java",
+      "sha256": "d28b0bb419d9deb0183a68f033baa413bd07bec81c10b5d9244c9c8e4150aca6"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/SignListener.java",
+      "sha256": "d04c61023d18d0ef8c048bbc1f685811ff8e115155461f4cb05838d9be09e2eb"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/listeners/UpdateWarning.java",
+      "sha256": "e97f1a5fa0b54d96f0b692a9821eb675c3a419a878fb2bed1cbaada306363106"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/AsyncPriceCalculator.java",
+      "sha256": "617b7dde5835fcbb7f874cd4f1cbd9a05d8c060e8fabbda121bcf214843579fb"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/AutosellManager.java",
+      "sha256": "eb9b012fca788c6bdd2cd019f8aaed7c64b3470103c41a5e8bae177357562dcb"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/ItemNBTManager.java",
+      "sha256": "47e2f9a76bd9a4d4d9e55c96cfdaf9c8cf62bf49d4f8daef2b1f28d80ccf0686"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/MythicLibNBTManager.java",
+      "sha256": "6b2c327745da88390c2baad0adbb06a9f8fa21cd385e543d8e81180cc5587d6b"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/NBTPriceManager.java",
+      "sha256": "dec139c5ce5ef7708f7baf43ef480bd446bdd22eb56e6613f1fe39caa870c449"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/PersistentDataNBTManager.java",
+      "sha256": "7093531147d1edf26b7fa2cc5af3ca39657920c8aa5ed94d6a1d4303e653c25e"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/PriceManager.java",
+      "sha256": "6e8a2fe700ca98f25fee043949aafb658d5dbaeebe322e4331121d6301a0f547"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/managers/RandomPriceManager.java",
+      "sha256": "5b3dcc3f507e2729938fb2d35c3ad8d4a940aaff2f7451156aa8638e54660592"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/SellGUI.java",
+      "sha256": "dbf56b693b9201f1a27604ba8fd9271c0438dd3095ab9d1fe7495db052bc4abb"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/SellGUIAPI.java",
+      "sha256": "c4e9b4b1f3b99c842f391730b4ca1fa172e7d51f058be31a221e68b2aa6a80f0"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/SellGUIMain.java",
+      "sha256": "bffaba222fedef97c0e3a809e11998d266979ee4e24b047ebdf817da518e3bce"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/UpdateChecker.java",
+      "sha256": "4e778287342320c23eef9971ef2664b2fb34ab181a18272241ce67a6c4c77431"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/utils/ColorUtils.java",
+      "sha256": "b542c692d7ba1c17f16877795ccdd0a33db015ed43a0db7764432cce760175b0"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/utils/ItemIdentifier.java",
+      "sha256": "a3470f9f79419655d0e7c8e6f3b82f17e09ade91136241b37eb561573f8c0ab6"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/utils/ItemStackNormalizer.java",
+      "sha256": "25427abef4cc5d6573c87eb79131affa5dadb6f966e2cc391788e986c5877269"
+    },
+    {
+      "path": "src/main/java/me/aov/sellgui/utils/ItemUtils.java",
+      "sha256": "b966431cd5bf4986b32ab7046df46f6bf60835b88fe22736cd494007f857868f"
+    },
+    {
+      "path": "src/main/resources/config.yml",
+      "sha256": "0f3bc932b49ebbb38a2bf5bd0695060fb4ba4bfbf758554cdd22a14554f7fc84"
+    },
+    {
+      "path": "src/main/resources/customitems.yml",
+      "sha256": "cb93f743b02c2366e53637ae15ee8b76c7aac71b52692e6b56644c1658687b8e"
+    },
+    {
+      "path": "src/main/resources/custommenuitems.yml",
+      "sha256": "a294e4f6c29d319f821bf52a4e50083defbe9b7487cb87767341a373090ff53e"
+    },
+    {
+      "path": "src/main/resources/gui/autosell_settings.yml",
+      "sha256": "344d1f2a904b360897ee29cc8d247e684a51b6778dab5080c279d493bf5eddaf"
+    },
+    {
+      "path": "src/main/resources/gui/price_evaluation.yml",
+      "sha256": "6d6a558703ca3f4daefd0f552fec4947cb70cafc5df610c94951a2aff72d8fe6"
+    },
+    {
+      "path": "src/main/resources/gui/price_setter.yml",
+      "sha256": "67ac02ce19ebe878481e71c0909005efa2e0dffae3b0d3b7716800bf9a52ca2a"
+    },
+    {
+      "path": "src/main/resources/gui/sell_menus/default.yml",
+      "sha256": "653061785b39b28876d1152dbf9c9ff0a1600b3b784930c7ba3f7c3864815a8d"
+    },
+    {
+      "path": "src/main/resources/gui/sell_menus/fishing.yml",
+      "sha256": "42e01a2a5c50ca1ef6fc2b543e048cb44eb5962c5e232021fb82c501ad18592f"
+    },
+    {
+      "path": "src/main/resources/itemprices.yml",
+      "sha256": "29071e8c685254f6530a5ece62097d1fa6c731f767c1f87716cc2ff89b796f86"
+    },
+    {
+      "path": "src/main/resources/log.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/main/resources/messages.yml",
+      "sha256": "e14e09e27ca65940fcfc853663e6b6bd3edb0bd5a9ddd8d2ffa195df19e20a00"
+    },
+    {
+      "path": "src/main/resources/mmoitems.yml",
+      "sha256": "92c9a96108fc2eeb5372b4cc104005167651b60589eccf4d992510b00340d4ae"
+    },
+    {
+      "path": "src/main/resources/nexo.yml",
+      "sha256": "8f300f07958b8e9230202ba963770be007e15492c2f5c3f101d9fadcc59202de"
+    },
+    {
+      "path": "src/main/resources/plugin.yml",
+      "sha256": "f9a1819a21592ef44bc6ae69e0af42731f682d0e306cc464c876b07947a399f5"
+    },
+    {
+      "path": "src/main/resources/random-prices.yml",
+      "sha256": "dafc8d6d973aebc4d61dd782beec5195c155d24237186ecd71ad9e0abed9cac5"
+    },
+    {
+      "path": "src/main/resources/sounds.yml",
+      "sha256": "d544dcd4e8234339bb648aa808b77710eed37c3ba03333ca04d7c5572a78ba12"
+    }
+  ],
+  "source_build_match": "Rebuilt from this repository using JDK 21 and Maven on 2026-12-06; ZIP CRC, class references and nested JARs passed known LMX checks.",
+  "recovery_source_status": "ProcessedGoodsBridge and its pricing hook are now included in editable Java.",
+  "previous_infected_artifacts": [],
+  "cleanup_date": "2026-12-06"
 }

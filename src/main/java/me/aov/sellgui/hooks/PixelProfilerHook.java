@@ -63,6 +63,8 @@ public final class PixelProfilerHook {
     }
 
     public double price(ItemStack item) {
+        double processedPrice = ProcessedGoodsBridge.price(item);
+        if (processedPrice > 0) return processedPrice;
         if (!ready || profiler == null || !profiler.isEnabled() || item == null || item.getType().isAir()) return 0;
         try {
             if (shop.get(profiler) == null || sales.get(profiler) == null) return 0;

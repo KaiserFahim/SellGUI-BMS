@@ -4,3 +4,6 @@ target/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local compile-only plugin APIs
+libs/*.jar

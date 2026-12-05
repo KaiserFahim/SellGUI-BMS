@@ -1,3 +1,5 @@
+> **6 December 2026:** Use the clean source/build and downloads described in [SECURITY-CLEANUP.md](SECURITY-CLEANUP.md). Earlier archived server binaries were superseded.
+
 # SellGUI v3
 
 <img width="800" height="200" alt="2028end" src="https://github.com/user-attachments/assets/14beab6b-c27b-4777-96fc-c91bbe6e82ae" />
