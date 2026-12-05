@@ -1,0 +1,11 @@
+{
+  "name": "SellGUI-BMS",
+  "repo": "SellGUI-BMS",
+  "version": "local-source",
+  "live": false,
+  "artifact": null,
+  "sha256": null,
+  "source_root": "G:/Github Repos/PixelProfiler/SellGUI-3.1",
+  "source_files": [],
+  "source_build_match": "not rebuilt"
+}

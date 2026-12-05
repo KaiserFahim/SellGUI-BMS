@@ -1,0 +1,103 @@
+# SellGUI v3 core configuration.
+# GUI layout and menu filters are configured in the gui/ folder.
+
+general:
+  config-version: "5"
+  debug: false
+  check-updates: false
+  close-after-sell: false
+  allow-player-evaluation-stack: false
+  add-worth-lore: true
+  worth-lore-whitelist-gui: false
+  # If worth-lore-whitelist-gui is true, worth lore only shows in GUI titles listed here.
+  worth-lore-whitelist-gui-titles:
+    - "Shulker Box"
+    - "Large Chest"
+    - "<#FFFFFF>ABC"
+    - "&#FFFFFFABC2"
+    - "Chest"
+    - "Inventory"
+  worth-lore-blacklist-gui-titles:
+    - "ah"
+    - "Auction House"
+    - "My Chest"
+
+addons:
+  enabled: true
+  folder: "addons"
+
+economy:
+  use-vault: true
+  money-format: "$%.2f"
+  min-transaction: 0.01
+  max-transaction: 1000000.0
+  tax-rate: 0.0
+  round-prices: false
+  places-to-round: 2
+  sell-bonuses: {}
+
+# Legacy paths still used by older parts of the plugin.
+use-essentials-price: false
+use-shopguiplus-price: false
+places-to-round: 2
+drop-items-on-close: false
+log-transactions: true
+sellall-show-preview: true
+sell-all-command-sell-enchanted: false
+
+items:
+  custom-items: true
+  mmoitems:
+    enabled: true
+    use-custom-prices: true
+    price-multiplier: 1.0
+  nexo:
+    enabled: true
+    use-custom-prices: true
+    price-multiplier: 1.0
+
+prices:
+  nbt-pricing: false
+  calculation-method: "pixelprofiler" # auto, addon, config, essentials, nbt, shopguiplus
+  default-price: 0.0
+  multipliers:
+    enabled: true
+    permission-based: true
+    default-multiplier: 1.0
+    max-multiplier: 5.0
+  random-pricing:
+    enabled: false
+    variation-percent: 10.0
+
+autosell:
+  show-item-summary: true
+
+stacking:
+  enabled: true
+  normalize-on-join: true
+  normalize-on-quit: true
+  normalize-on-plugin-disable: true
+  normalize-smelt-results: true
+  normalize-after-furnace-extract: true
+
+performance:
+  cache-prices: false
+  cache-duration: 300
+  async-calculations: false
+  max-concurrent-operations: 10
+  gui-update-interval: 20
+  price-update-interval: 100
+
+logging:
+  enabled: true
+
+integrations:
+  placeholderapi: true
+  essentials: true
+  vault: true
+
+advanced:
+  show-placeholder-errors: true
+
+settings:
+  money-format: "$%.2f"

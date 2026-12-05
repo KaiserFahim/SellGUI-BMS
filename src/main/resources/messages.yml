@@ -1,0 +1,221 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                       SellGUI - Messages Configuration                       ║
+# ║                      📝 Complete message customization                       ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │                            💬 GENERAL MESSAGES                              │
+# └─────────────────────────────────────────────────────────────────────────────┘
+general:
+  prefix: "&6[&eѕᴇʟʟɢᴜɪ&6] "      # 🏷️ Plugin prefix
+  no_permission: "&c❌ ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪѕѕɪᴏɴ ᴛᴏ ᴜѕᴇ ᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ!"
+  player_only: "&c👤 ᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ᴏɴʟʏ ʙᴇ ᴜѕᴇᴅ ʙʏ ᴘʟᴀʏᴇʀѕ!"
+  invalid_usage: "&c⚠️ ɪɴᴠᴀʟɪᴅ ᴜѕᴀɢᴇ! ᴜѕᴇ: &e%usage%"
+  plugin_reloaded: "&a✅ ᴘʟᴜɢɪɴ ʀᴇʟᴏᴀᴅᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ!"
+  not_a_command: "&c❌ ɴᴏᴛ ᴀ ᴠᴀʟɪᴅ ᴄᴏᴍᴍᴀɴᴅ!"
+
+  # 📝 Placeholder Messages
+  placeholder_not_found: "&c[ᴘʟᴀᴄᴇʜᴏʟᴅᴇʀ %placeholder% ɴᴏᴛ ꜰᴏᴜɴᴅ]"
+  placeholder_fallback: "&7[ɴ/ᴀ]"
+  placeholderapi_not_found: "&e⚠️ ᴘʟᴀᴄᴇʜᴏʟᴅᴇʀᴀᴘɪ ɴᴏᴛ ꜰᴏᴜɴᴅ - ᴜѕɪɴɢ ʙᴜɪʟᴛ-ɪɴ ᴘʟᴀᴄᴇʜᴏʟᴅᴇʀѕ"
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │                             🛒 SELL NOTIFICATIONS                           │
+# └─────────────────────────────────────────────────────────────────────────────┘
+sell:
+  no_items: "&c❌ ɴᴏ ɪᴛᴇᴍѕ ᴛᴏ ѕᴇʟʟ!"
+  sold_success: "&a✅ ѕᴏʟᴅ ɪᴛᴇᴍѕ ꜰᴏʀ &e$%total%!"
+  sold_summary: "&7📦 ѕᴏʟᴅ %count% ɪᴛᴇᴍѕ"
+  transaction_failed: "&c❌ ᴛʀᴀɴѕᴀᴄᴛɪᴏɴ ꜰᴀɪʟᴇᴅ! ᴘʟᴇᴀѕᴇ ᴛʀʏ ᴀɢᴀɪɴ."
+  evaluation_required: "&c⚠️ ᴛʜɪѕ ɪᴛᴇᴍ ʀᴇǫᴜɪʀᴇѕ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ʙᴇꜰᴏʀᴇ ѕᴇʟʟɪɴɢ! ᴜѕᴇ &f/ѕᴇʟʟɢᴜɪ ᴇᴠᴀʟᴜᴀᴛᴇ"
+  lore_worth: "&7ᴡᴏʀᴛʜ: &a$%price%"
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │                            💰 SELLALL NOTIFICATIONS                         │
+# └─────────────────────────────────────────────────────────────────────────────┘
+sellall:
+  section_confirm: "&fѕᴇʟʟᴀʟʟ ᴄᴏɴꜰɪʀᴍᴀᴛɪᴏɴ"
+  confirm_message: "&eʏᴏᴜ ᴡɪʟʟ ʀᴇᴄᴇɪᴠᴇ &a$%total% &eꜰꜰᴏʀ ѕᴇʟʟɪɴɢ ᴀʟʟ ɪᴛᴇᴍѕ."
+  no_items: "&c❌ ɴᴏ ɪᴛᴇᴍѕ ᴛᴏ ѕᴇʟʟ ɪɴ ʏᴏᴜʀ ɪɴᴠᴇɴᴛᴏʀʏ!"
+  sold_message: "&a✔ ѕᴏʟᴅ %count% ɪᴛᴇᴍѕ ꜰᴏʀ &e$%total%!"
+  preview_header: "&f⛏ ɪᴛᴇᴍ ᴛᴏ ʙᴇ ѕᴏʟᴅ:"
+  confirm_footer: "&a&ʟ✔ &f/ѕᴇʟʟᴀʟʟ ᴄᴏɴꜰɪʀᴍ &7- ᴘʀᴏᴄᴇᴇᴇᴅ ᴡɪᴛʜ ѕᴀʟᴇ"
+  cancel_footer: "&c&ʟ✗ &7ᴀɴʏ ᴏᴛʜᴇʀ ᴀᴄᴛɪᴏɴ - ᴄᴀɴᴄᴇʟ"
+  evaluation_required: "&e⚠️ %count% ɪᴛᴇᴍѕ ʀᴇǫᴜɪʀᴇ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ʙᴇꜰᴏʀᴇ ѕᴇʟʟɪɴɢ. ᴜѕᴇ &f/ѕᴇʟʟɢᴜɪ ᴇᴠᴀʟᴜᴀᴛᴇ"
+  preview_more: "&8... ᴍᴏʀᴇ"
+  separator: "&f "
+  confirm_proceed: "&a&ʟ✔ &f/ѕᴇʟʟᴀʟʟ ᴄᴏɴꜰɪʀᴍ &7- ᴛᴏ ᴄᴏɴꜰɪʀᴍ ѕᴇʟʟ ᴀʟʟ"
+  confirm_cancel: "&c&ʟ❌ &7ѕᴋɪᴘ ᴛʜɪѕ ᴍᴇѕѕᴀɢᴇ - ᴛᴏ ᴄᴀɴᴄᴇʟ"
+  item_to_be_sold: "&f⛏ ɪᴛᴇᴍ ᴛᴏ ʙᴇ ѕᴏʟᴅ:"
+  sell_all_format: "&8- &f%item_name% &7x%item_amount% &f→ &a$%price%"
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │                         📊 PRICE EVALUATION NOTIFICATIONS                   │
+# └─────────────────────────────────────────────────────────────────────────────┘
+price_evaluation:
+  # Basic messages
+  no_item: "&c❌ ᴘʟᴀᴄᴇ ᴀɴ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ ᴄᴇɴᴛᴇʀ ѕʟᴏᴛ ꜰɪʀѕᴛ!"
+  no_price_set: "&c❌ ѕᴇᴛ ᴀ ᴘʀɪᴄᴇ ʀᴀɴɢᴇ ꜰɪʀѕᴛ!"
+  evaluation_started: "&a⚡ ᴘʀɪᴄᴇ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ѕᴛᴀʀᴛᴇᴅ!"
+  evaluation_complete: "&a✅ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ᴄᴏᴍᴘʟᴇᴛᴇ!"
+  evaluation_complete_chat: "&a✅ ᴘʀɪᴄᴇ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ᴄᴏᴍᴘʟᴇᴛᴇ! ꜰɪɴᴀʟ ᴘʀɪᴄᴇ: &e$%price%"
+
+  # Animation messages
+  rolling: "&e🎲 ʀᴏʟʟɪɴɢ ᴘʀɪᴄᴇ... $%price%"
+  current_price: "&7ᴄᴜʀʀᴇɴᴛ: &e$%price%"
+  final_price: "&a✅ ꜰɪɴᴀʟ ᴘʀɪᴄᴇ: &e$%price%"
+
+  # Success messages
+  jackpot: "&6&ʟᴊᴀᴄᴋᴘᴏᴛ! ᴍᴀxɪᴍᴜᴍ ᴘʀɪᴄᴇ!"
+  good_luck: "&eɢᴏᴏᴅ ʟᴜᴄᴋ!"
+  price_set: "&aᴘʀɪᴄᴇ ʜᴀѕ ʙᴇᴇɴ ѕᴇᴛ!"
+
+  # Error messages
+  invalid_range: "&c❌ ɪɴᴠᴀʟɪᴅ ᴘʀɪᴄᴇ ʀᴀɴɢᴇ!"
+  price_too_low: "&c❌ ᴘʀɪᴄᴇ ᴛᴏᴏ ʟᴏᴡ! ᴍɪɴɪᴍᴜᴍ: $%min%"
+  price_too_high: "&c❌ ᴘʀɪᴄᴇ ᴛᴏᴏ ʜɪɢʜ! ᴍᴀxɪᴍᴜᴍ: $%max%"
+
+  # Validation messages
+  no_item_in_slot: "&c❌ ᴘʟᴇᴀѕᴇ ᴘʟᴀᴄᴇ ᴀɴ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ ᴄᴇɴᴛᴇʀ ѕʟᴏᴛ!"
+  no_price_configured: "&c❌ ᴘʟᴇᴀѕᴇ ѕᴇᴛ ᴀ ᴘʀɪᴄᴇ ꜰɪʀѕᴛ! ᴜѕᴇ ꜰɪxᴇᴅ ᴏʀ ʀᴀɴᴅᴏᴍ ᴘʀɪᴄᴇ ʙᴜᴛᴛᴏɴѕ."
+  evaluation_in_progress: "&c❌ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ᴀʟʀᴇᴀᴅʏ ɪɴ ᴘʀᴏɢʀᴇѕѕ!"
+  stack_evaluation_disabled: "&c❌ ʏᴏᴜ ᴄᴀɴɴᴏᴛ ᴇᴠᴀʟᴜᴀᴛᴇ ѕᴛᴀᴄᴋᴇᴅ ɪᴛᴇᴍѕ."
+  # State messages
+  max_price_achieved: "&6🎉 ᴊᴀᴄᴋᴘᴏᴛ! ʏᴏᴜ ɢᴏᴛ ᴛʜᴇ ᴍᴀxɪᴍᴜᴍ ᴘʀɪᴄᴇ!"
+  animation_running: "&e⚡ ᴘʀɪᴄᴇ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ ɪɴ ᴘʀᴏɢʀᴇѕѕ..."
+  animation_complete: "&a✅ ᴀɴɪᴍᴀᴛɪᴏɴ ᴄᴏᴍᴘʟᴇᴛᴇ!"
+  cannot_remove_item: "&c❌ ᴄᴀɴɴᴏᴛ ʀᴇᴍᴏᴠᴇ ɪᴛᴇᴍ ᴅᴜʀɪɴɢ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ!"
+  gui_locked: "&c🔒 ɢᴜɪ ɪѕ ʟᴏᴄᴋᴇᴅ ᴅᴜʀɪɴɢ ᴇᴠᴀʟᴜᴀᴛɪᴏɴ!"
+
+# ┌─────────────────────────────────────────────────────────────────────────────┐
+# │                             ⚙️ AUTOSELL MESSAGES                            │
+# └─────────────────────────────────────────────────────────────────────────────┘
+autosell:
+  enabled: "&a✅ ᴀᴜᴛᴏѕᴇʟʟ ꜰᴏʀ &f%item_name% &a ʜᴀѕ ʙᴇᴇɴ &eᴇɴᴀʙʟᴇᴅ&a!"
+  disabled: "&c❌ ᴀᴜᴛᴏѕᴇʟʟ ꜰᴏʀ &f%item_name% &c ʜᴀѕ ʙᴇᴇɴ &eᴅɪѕᴀʙʟᴇᴅ&c!"
+  enable_autosell: "&a✅ ᴀᴜᴛᴏѕᴇʟʟ ʜᴀѕ ʙᴇᴇɴ &eᴇɴᴀʙʟᴇᴅ&a ꜰᴏʀ ᴀʟʟ ᴘʀɪᴄᴇᴅ ɪᴛᴇᴍѕ!"
+  disable_autosell: "&c❌ ᴀᴜᴛᴏѕᴇʟʟ ʜᴀѕ ʙᴇᴇɴ &eᴅɪѕᴀʙʟᴇᴅ&c ꜰᴏʀ ᴀʟʟ ᴘʀɪᴄᴇᴅ ɪᴛᴇᴍѕ!"
+  no_items_set: "&cʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ѕᴇᴛ ᴘʀɪᴄᴇѕ ꜰᴏʀ ᴀɴʏ ɪᴛᴇᴍѕ ʏᴇᴛ!"
+  sold: "ᴀᴜᴛᴏѕᴇʟʟ: +$%amount%%bonus%"
+  search_prompt: "&aᴛʏᴘᴇ ᴛʜᴇ ɪᴛᴇᴍ ɴᴀᴍᴇ ɪɴ ᴄʜᴀᴛ ᴛᴏ ѕᴇᴀʀᴄʜ. ᴛʏᴘᴇ 'ᴄʟᴇᴀʀ' ᴛᴏ ʀᴇѕᴇᴛ."
+
+# Command Messages
+commands:
+  # Main command
+  sellgui:
+    help:
+      - "&6&ʟ=== ѕᴇʟʟɢᴜɪ ᴄᴏᴍᴍᴀɴᴅѕ ==="
+      - "&e/ѕᴇʟʟɢᴜɪ &7- ᴏᴘᴇɴ ᴛʜᴇ ѕᴇʟʟ ɢᴜɪ"
+      - "&e/ѕᴇʟʟɢᴜɪ <ᴘʟᴀʏᴇʀ> &7- ᴏᴘᴇɴ ɢᴜɪ ꜰᴏʀ ᴀɴᴏᴛʜᴇʀ ᴘʟᴀʏᴇʀ"
+      - "&e/ѕᴇʟʟɢᴜɪ ʀᴇʟᴏᴀᴅ &7- ʀᴇʟᴏᴀᴅ ᴛʜᴇ ᴘʟᴜɢɪɴ"
+      - "&e/ѕᴇʟʟɢᴜɪ ѕᴇᴛᴘʀɪᴄᴇ <ᴘʀɪᴄᴇ> &7- ѕᴇᴛ ᴘʀɪᴄᴇ ꜰᴏʀ ʜᴇʟᴅ ɪᴛᴇᴍ"
+      - "&e/ѕᴇʟʟɢᴜɪ ᴇᴠᴀʟᴜᴀᴛᴇ &7- ᴇᴠᴀʟᴜᴀᴛᴇ ɪɴᴠᴇɴᴛᴏʀʏ ᴘʀɪᴄᴇѕ"
+      - "&e/ѕᴇʟʟɢᴜɪ ᴀᴜᴛᴏѕᴇʟʟ &7- ᴏᴘᴇɴ ᴛʜᴇ ᴀᴜᴛᴏѕᴇʟʟ ѕᴇᴛᴛɪɴɢѕ ᴍᴇɴᴜ" # New command
+      - "&6&ʟ======================="
+
+    opened_for_player: "&aᴏᴘᴇɴᴇᴅ ѕᴇʟʟɢᴜɪ ꜰᴏʀ %player%"
+    player_not_found: "&cᴘʟᴀʏᴇʀ '%player%' ɴᴏᴛ ꜰᴏᴜɴᴅ!"
+
+  # Price setter command
+  price_setter:
+    usage: "&cᴜѕᴀɢᴇ: /ѕᴇʟʟɢᴜɪᴘʀɪᴄᴇ <ᴘʀɪᴄᴇ> ᴏʀ /ѕᴇʟʟɢᴜɪᴘʀɪᴄᴇ"
+    no_item: "&cʏᴏᴜ ᴍᴜѕᴛ ʙᴇ ʜᴏʟᴅɪɴɢ ᴀɴ ɪᴛᴇᴍ ᴛᴏ ѕᴇᴛ ɪᴛѕ ᴘʀɪᴄᴇ!"
+    invalid_price: "&cɪɴᴠᴀʟɪᴅ ᴘʀɪᴄᴇ! ᴘʟᴇᴀѕᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ɴᴜᴍʙᴇʀ."
+    negative_price: "&cᴘʀɪᴄᴇ ᴄᴀɴɴᴏᴛ ʙᴇ ɴᴇɢᴀᴛɪᴠᴇ!"
+    price_set: "&aѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ ѕᴇᴛ ᴘʀɪᴄᴇ ꜰᴏʀ &f%item% &aᴛᴏ &e$%price%"
+    price_removed: "&aѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ ʀᴇᴍᴏᴠᴇᴅ ᴘʀɪᴄᴇ ꜰᴏʀ &f%item%"
+    price_updated: "&aᴘʀɪᴄᴇ ᴜᴘᴅᴀᴛᴇᴅ ꜰᴏʀ &f%item% &aᴛᴏ &e$%price%"
+
+  # Sell all command
+  sell_all:
+    usage: "&cᴜѕᴀɢᴇ: /ѕᴇʟʟᴀʟʟ"
+    no_items: "&cɴᴏ ɪᴛᴇᴍѕ ᴛᴏ ѕᴇʟʟ ɪɴ ʏᴏᴜʀ ɪɴᴠᴇɴᴛᴏʀʏ!"
+    sold_items: "&aѕᴏʟᴅ %count% ɪᴛᴇᴍѕ ꜰᴏʀ &e$%amount%"
+    sold_summary: "&7ѕᴏʟᴅ: %items%"
+
+# Price Setting Messages
+price_setting:
+  chat_input:
+    start: "&aᴇɴᴛᴇʀ ᴛʜᴇ ᴘʀɪᴄᴇ ꜰᴏʀ ᴛʜɪѕ ɪᴛᴇᴍ ɪɴ ᴄʜᴀᴛ:"
+    prompt: "&7ᴛʏᴘᴇ ᴀ ɴᴜᴍʙᴇʀ ᴏʀ 'ᴄᴀɴᴄᴇʟ' ᴛᴏ ᴄᴀɴᴄᴇʟ"
+    cancelled: "&cᴘʀɪᴄᴇ ѕᴇᴛᴛɪɴɢ ᴄᴀɴᴄᴇʟʟᴇᴅ."
+    timeout: "&cᴘʀɪᴄᴇ ѕᴇᴛᴛɪɴɢ ᴛɪᴍᴇᴅ ᴏᴜᴛ. ᴘʟᴇᴀѕᴇ ᴛʀʏ ᴀɢᴀɪɴ."
+    invalid_format: "&cɪɴᴠᴀʟɪᴅ ᴘʀɪᴄᴇ ꜰᴏʀᴍᴀᴛ! ᴘʟᴇᴀѕᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ɴᴜᴍʙᴇʀ."
+    success: "&aѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ ѕᴇᴛ ᴘʀɪᴄᴇ ꜰᴏʀ &f%item% &7(%type%) &aᴛᴏ &e$%price%"
+    removed: "&aѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ ʀᴇᴍᴏᴠᴇᴅ ᴘʀɪᴄᴇ ꜰᴏʀ &f%item% &7(%type%)"
+    failed: "&cꜰᴀɪʟᴇᴅ ᴛᴏ ѕᴇᴛ ᴘʀɪᴄᴇ! ᴄʜᴇᴄᴋ ᴄᴏɴѕᴏʟᴇ ꜰᴏʀ ᴇʀʀᴏʀѕ."
+
+# Transaction Messages
+transactions:
+  sell:
+    success: "&aѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ ѕᴏʟᴅ %count% ɪᴛᴇᴍѕ ꜰᴏʀ &e$%amount%"
+    individual: "&7- %item% x%count% = &e$%price%"
+    total: "&aᴛᴏᴛᴀʟ ᴇᴀʀɴᴇᴅ: &e$%total%"
+
+# Error Messages
+errors:
+  # General errors
+  general:
+    unknown_error: "&cᴀɴ ᴜɴᴋɴᴏᴡɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ! ᴘʟᴇᴀѕᴇ ᴄᴏɴᴛᴀᴄᴛ ᴀɴ ᴀᴅᴍɪɴɪѕᴛʀᴀᴛᴏʀ."
+    database_error: "&cᴅᴀᴛᴀʙᴀѕᴇ ᴇʀʀᴏʀ! ᴘʟᴇᴀѕᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ." #sooooooooooonnnnnnnnn.
+    config_error: "&cᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ᴇʀʀᴏʀ! ᴄʜᴇᴄᴋ ᴄᴏɴѕᴏʟᴇ ꜰᴏʀ ᴅᴇᴛᴀɪʟѕ."
+
+  # Item errors
+  items:
+    invalid_item: "&cɪɴᴠᴀʟɪᴅ ɪᴛᴇᴍ!"
+    no_price: "&cᴛʜɪѕ ɪᴛᴇᴍ ʜᴀѕ ɴᴏ ᴘʀɪᴄᴇ ѕᴇᴛ!"
+    price_calculation_failed: "&cꜰᴀɪʟᴇᴅ ᴛᴏ ᴄᴀʟᴄᴜʟᴀᴛᴇ ɪᴛᴇᴍ ᴘʀɪᴄᴇ!"
+
+  # Permission errors
+  permissions:
+    no_access: "&cʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴀᴄᴄᴇѕѕ ᴛᴏ ᴛʜɪѕ ꜰᴇᴀᴛᴜʀᴇ!"
+    admin_only: "&cᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ ɪѕ ꜰᴏʀ ᴀᴅᴍɪɴɪѕᴛʀᴀᴛᴏʀѕ ᴏɴʟʏ!"
+
+  # Economy errors
+  economy:
+    not_available: "&cᴇᴄᴏɴᴏᴍʏ ѕʏѕᴛᴇᴍ ɴᴏᴛ ᴀᴠᴀɪʟᴀʙʟᴇ!"
+    transaction_failed: "&cᴛʀᴀɴѕᴀᴄᴛɪᴏɴ ꜰᴀɪʟᴇᴅ! ᴘʟᴇᴀѕᴇ ᴛʀʏ ᴀɢᴀɪɴ."
+
+# Success Messages
+success:
+  # Configuration
+  config:
+    reloaded: "&aᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ʀᴇʟᴏᴀᴅᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ!"
+    saved: "&aᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ѕᴀᴠᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ!"
+
+  # Database
+  database: #sooooooooooonnnnnnnnn.
+    connected: "&aᴅᴀᴛᴀʙᴀѕᴇ ᴄᴏɴɴᴇᴄᴛᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ!" #sooooooooooonnnnnnnnn.
+    updated: "&aᴅᴀᴛᴀʙᴀѕᴇ ᴜᴘᴅᴀᴛᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ!" #sooooooooooonnnnnnnnn.
+
+
+# Debug Messages (only shown when debug mode is enabled)
+debug:
+  messages:
+    price_calculation: "&7[ᴅᴇʙᴜɢ] ᴄᴀʟᴄᴜʟᴀᴛɪɴɢ ᴘʀɪᴄᴇ ꜰᴏʀ %item%: $%price%"
+    gui_update: "&7[ᴅᴇʙᴜɢ] ᴜᴘᴅᴀᴛɪɴɢ ɢᴜɪ ꜰᴏʀ %player%"
+    database_query: "&7[ᴅᴇʙᴜɢ] ᴅᴀᴛᴀʙᴀѕᴇ ǫᴜᴇʀʏ: %query%"
+    config_load: "&7[ᴅᴇʙᴜɢ] ʟᴏᴀᴅɪɴɢ ᴄᴏɴꜰɪɢ: %config%"
+
+# Placeholders
+placeholders:
+  # Player placeholders
+  player: "%player%"
+  player_balance: "%balance%"
+  player_name: "%player_name%"
+
+  # Item placeholders
+  item_name: "%item%"
+  item_type: "%type%"
+  item_count: "%count%"
+  item_price: "%price%"
+  item_total: "%total%"
+
+  # GUI placeholders
+  gui_title: "%title%"
+  page_current: "%current%"
+  page_total: "%total%"
+
+# Date/Time Formats
+formats:
+  currency: "$%.2ꜰ"
+  number: "%.2ꜰ"
